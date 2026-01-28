@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>table</title>
+</head>
+<style>
+
+table, td,tr,th
+
+table{
+border: 1px solid black;
+border-collapse:collapse;
+}
+
+table{
+    width: 400px;
+    height: 300px;
+    background-color: white;
+}
+
+</style>
+<body>
+
+<table>
+    
+    <tr>
+        <th>ID</th> <th>Name</th> <th>Subject</th> <th>Marks</th>
+    </tr>
+
+    <tr>
+        <td rowspan="4">1</td>
+        <td rowspan="4">David</td>
+        <td>Maths</td> <td>80</td>
+    </tr>
+
+<tr>
+    <tr><td>Physics</td><td>90</td></tr>
+    <tr><td>Computer</td><td>70</td></tr>
+</tr>
+
+<tr>
+    <td rowspan="5">2</td>
+    <td rowspan="5">Alex</td>
+    <td>Maths</td><td>80</td>
+    <tr><td>Physics</td><td>70</td></tr>
+    <tr><td>Computer</td><td>90</td></tr>
+
+</tr>
+
+</table>
+</body>
+</html>

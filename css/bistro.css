@@ -1,0 +1,14 @@
+img {
+  display: block;
+  margin: 0 auto;
+}
+
+
+h1{
+text-align: center;
+font-family: serif;
+font-weight: normal;
+text-transform: uppercase;
+border-bottom: 1px solid ;
+margin-top: 30px;
+}
